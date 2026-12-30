@@ -1,0 +1,3 @@
+Go to springboots website and install the zip:
+Java 17, Maven
+

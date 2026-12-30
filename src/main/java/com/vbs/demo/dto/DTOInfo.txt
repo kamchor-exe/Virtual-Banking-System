@@ -1,0 +1,19 @@
+
+DTO is Data Transfer Object
+it is used in springboot to transfer multiple values. (eg. From backend to DB)
+
+It is a object Which contains multiple variables, which carry the data.
+It can be used as a data type (like struct in C)
+
+Each feature required different variables, so different DTO is made for each.
+
+It has 3 main decorators, @Data, @AllArgsConstructor, @NoArgsConstructor; which are provided by lombok
+
+@Data: Creates getters and setter methods for the that class (DTO)
+    like, setId(), getBalance();
+    without data we'll have to write these methods manually.
+    Also gives equals(), toString() and HashCode
+
+@AllArgs: Automatically generates a constructor containing all class fields as parameters.
+
+@NoArgs: Automatically generates a constructor with no parameters.

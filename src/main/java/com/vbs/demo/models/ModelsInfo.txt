@@ -1,0 +1,9 @@
+Models are classes which are used to:
+    1- Create tables in database
+        using @Entity decorator.
+        It also has @Data, @AllArgsConstructor, @NoArgsConstructor
+            Which creates the getters and setters to access the contents of tables (from rows)
+
+    2- To create a space to store the data
+        eg. user table has 7 attrributes, thus if we need a place to save those 7 attributes, we create a object of that class (table), (User user = userRepo.....)
+

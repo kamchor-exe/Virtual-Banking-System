@@ -1,0 +1,2 @@
+Controllers are like managers, they handle the actual transactions and data transfer
+They are shown by @RestController decoretor.
